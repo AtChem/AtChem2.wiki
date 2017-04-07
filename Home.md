@@ -1,7 +1,3 @@
 Welcome to the AtChem wiki!
 
-https://atchem.leeds.ac.uk/webapp/
-
-http://mcm.leeds.ac.uk/MCMv3.3.1/atchem/tutorial_intro.htt
-
-http://mcm.leeds.ac.uk/MCM/
+AtChem is a modelling software based on web application [[AtChem on-line]]. It is designed to run the Master Chemical Mechanism (MCM, [[http://mcm.leeds.ac.uk/MCM/]]) but can be used with any chemical mechanism in the same format.
