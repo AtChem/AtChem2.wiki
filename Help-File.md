@@ -1,17 +1,4 @@
 
-AtChem on–line
-
-version 1.1
-Help
-About AtChem on–line
-
-AtChem on–line is a tool for running simulations of Master Chemical Mechanism using just your web browser, no installation is required. The user needs to supply two files: one with the chemical reactions and one with initial concentrations, change other parameters if necessary and press “Submit”. A link to a zip file with the results should appear soon.
-
-Currently there is one login for everyone – this will be changed in the future and users will need to register to receive an individual login. Until then, remember that everyone can access your data.
-
-On the home page you can find links to example input files. The set “simplest” describes a very simple model with one reaction. The set “allfiles” defines a larger model and contains all possible types of input file. The format of input files is described in detail below.
-
-There is an online tutorial designed to lead you through the features of the AtChem on-line tool. It is available on the MCM website
 Input data files
 Mechanism file
 
@@ -154,6 +141,3 @@ Description – this can be used to record any information you like about the mo
 JFAC species: Used to compare a constrained photolysis rate to the photolysis rate calculated by the model. The factor by which they differ is used to correct the other calculated photolysis rates.
 
 Production and Loss rates output: These are used to specify which species the production and loss rates should be output for.
-Further help
-
-This application is still under development and any feedback you have will be appreciated.
