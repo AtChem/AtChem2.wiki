@@ -17,7 +17,7 @@
 
 **latitude** and **longitude**: Should be set to the location of the experiment
 
-**Day** and **month** and **year**: Should be set to the date of the experiment
+**day** and **month** and **year**: Should be set to the date of the experiment
 
 **inst. rates output step size**: Frequency of output for the instantaneous rates for every reaction in the model (seconds). The output is produced as 1 file for each step and the name of the file corresponds to the time in seconds
 Other
