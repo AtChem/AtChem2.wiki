@@ -1,7 +1,3 @@
-## University of Leicester
-* Samuel Cox
-* Roberto Sommariva
-
 ## University of Leeds
 * Kasia Borońska
 * Peter Jimack
@@ -10,7 +6,11 @@
 * David Waller
 * Jenny Young
 
-## NCAS/University of York
+## University of Leicester
+* Samuel Cox
+* Roberto Sommariva
+
+## University of York / NCAS
 * Andrew Rickard
 
 ## CEAM
