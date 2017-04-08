@@ -1,5 +1,7 @@
 Can be given a fixed value or constrained to a data file provided in the environmental constraints zip file (set value to CONSTRAINED). Some variables (specified below) can be ignored (set value to NOTUSED). Some environmental variables can also be calculated by the model. To use this feature the value should be set to CALC and the necessary additional inputs must be given; details of required inputs are given below.
 
+## Required Environment variables
+
 **M**: Number of air molecules (molecules cm-3)
 
 Can be calculated, requires temperature and pressure to be provided
@@ -34,6 +36,8 @@ Can be calculated, requires date to be provided
 Cannot be set to "NOTUSED", must be fixed, constrained or calculated.
 
 Default value=0.28782328e+00
+
+## Optional Environment variables
 
 **BOUNDARYLAYERHEIGHT**: Allows user to set the boundary layer height
 
