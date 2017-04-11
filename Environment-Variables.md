@@ -12,7 +12,7 @@ Number density of air (molecules cm-3)
 * constrained
 * calculated
 
-Default = 2.60e+19
+Default = 2.46e+19
 
 ### TEMP
 
@@ -21,7 +21,7 @@ Ambient temperature (K)
 * fixed value
 * constrained
 
-Default value=281.95
+Default value = 298
 
 ### PRESS
 
@@ -32,7 +32,7 @@ Ambient pressure (torr)
 * calculated - not implemented
 * ignored
 
-Default value= NOTUSED
+Default value = 101325
 
 ### RH
 
@@ -42,7 +42,7 @@ Relative humidity (%)
 * constrained
 * ignored
 
-Default value= NOTUSED
+Default value = NOTUSED
 
 ### H2O
 
@@ -53,7 +53,7 @@ Water concentration (molecules cm-3)
 * calculated
 * ignored
 
-Default value=3.06e+17
+Default value = 3.06e+17
 
 ## DEC
 
@@ -71,7 +71,11 @@ Default value=0.28782328e+00
 
 Allows user to set the boundary layer height
 
-Cannot be calculated. Default value= NOTUSED
+* fixed value
+* constrained
+* ignored
+
+Default value = NOTUSED
 
 ### DILUTE
 
@@ -81,7 +85,7 @@ Dilution rate (s-1)
 * constrained
 * ignored
 
-Default value= 6.77E-6
+Default value = 6.77E-6
 
 ### JFAC
 
@@ -94,7 +98,7 @@ Can be calculated by comparing a measured photolysis rate to that calculated by 
 * calculated
 * ignored
 
-Default value=NOTUSED
+Default value = NOTUSED
 
 ### ROOFOPEN
 
@@ -104,4 +108,4 @@ Flag to turn photolysis rates on or off 0=off, 1=on.
 * constrained
 * ignored
 
-Default value is 1
+Default value = 1
