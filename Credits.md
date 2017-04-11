@@ -1,3 +1,5 @@
+# Contributors
+
 ## University of Leeds
 * Kasia Borońska
 * Peter Jimack
@@ -8,7 +10,7 @@
 
 ## University of Leicester
 * Samuel Cox
-* Roberto Sommariva
+* Roberto Sommariva (also **University of Birmingham**)
 
 ## University of York / NCAS
 * Andrew Rickard
@@ -16,14 +18,7 @@
 ## CEAM
 * Monica Vázquez Moreno
 
-## Funding
+# Funding
 * EUROCHAMP http://www.eurochamp.org/
 * NERC http://www.nerc.ac.uk/
 * University of Leicester http://le.ac.uk/
-
-
-
-
-
-
-
