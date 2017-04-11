@@ -1,22 +1,32 @@
 **Environment Variables** can be given a fixed (constant) value or be prescribed (`CONSTRAINED`), in which case the corresponding data file must be in the `environmentalConstraints/` directory. Some variables can be calculated by the model (`CALC`) and some can be ignored (`NOTUSED`). The settings of each variable is set in the `modelConfiguration/environmentVariables.config` file.
 
-Details of the variables and the possible settings they can have are given below.
+Details of the variables, their default values and the acceptable settings they can have are given below.
 
 ## Required Environment Variables
 
-**M**: Number of air molecules (molecules cm-3)
+### M
 
-Can be calculated, requires temperature and pressure to be provided
+Number density of air (molecules cm-3)
+
+* fixed value
+* prescribed
+* calculated
+* ignored
 
 Cannot be NOTUSED
 
-Default value=2.60e+19
+Default = 2.60e+19
 
-**TEMP**: Temperature (K)
+### TEMP
+
+Ambient temperature (K)
 
 Must be provided as a fixed value or constrained. CANNOT be calculated or NOTUSED Default value=281.95
 
-Pressure: Torr
+### PRESS
+
+Ambient pressure (torr)
+
 Cannot be calculated. Default value= NOTUSED
 
 **RH**: Relative humidity
@@ -58,3 +68,9 @@ Default value=NOTUSED
 **ROOFOPEN**: Flag to turn photolysis rates on or off 0=off, 1=on.
 
 Cannot be calculated. Can be NOTUSED. Default value is 1
+
+
+* fixed value
+* prescribed
+* calculated
+* ignored
