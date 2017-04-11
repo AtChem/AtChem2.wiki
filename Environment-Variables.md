@@ -10,7 +10,7 @@ Number density of air (molecules cm-3)
 
 * fixed value
 * constrained
-* calculated
+* calculated - requires PRESS set to constant value or CONSTRAINED
 
 Default = 2.46e+19
 
@@ -29,8 +29,7 @@ Ambient pressure (torr)
 
 * fixed value
 * constrained
-* calculated - not implemented
-* ignored
+* calculated - requires M set to constant value or CONSTRAINED **(not implemented)**
 
 Default value = 101325
 
@@ -50,10 +49,9 @@ Water concentration (molecules cm-3)
 
 * fixed value
 * constrained
-* calculated
-* ignored
+* calculated - requires RH set to constant value or CONSTRAINED
 
-Default value = 3.06e+17
+Default value = 2.46e+17
 
 ## DEC
 
@@ -61,15 +59,15 @@ Declination of the sun (radians)
 
 * fixed value
 * constrained
-* calculated -- date to be provided
+* calculated -- requires date, latitude, longitude
 
-Default value=0.28782328e+00
+Default value = 0.41
 
 ## Environment Variables (optional)
 
 ### BOUNDARYLAYERHEIGHT
 
-Allows user to set the boundary layer height
+Allows user to set the boundary layer height (m) **currently in cm**
 
 * fixed value
 * constrained
@@ -85,7 +83,7 @@ Dilution rate (s-1)
 * constrained
 * ignored
 
-Default value = 6.77E-6
+Default value = NOTUSED
 
 ### JFAC
 
@@ -96,16 +94,16 @@ Can be calculated by comparing a measured photolysis rate to that calculated by 
 * fixed value
 * constrained
 * calculated
-* ignored
 
-Default value = NOTUSED
+Default value = 1
 
 ### ROOFOPEN
 
-Flag to turn photolysis rates on or off 0=off, 1=on.
+Flag to turn photolysis rates ON or OFF
+
+0=off, 1=on
 
 * fixed value
 * constrained
-* ignored
 
-Default value = 1
+Default value = 0
