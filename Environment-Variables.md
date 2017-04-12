@@ -1,4 +1,12 @@
-**Environment Variables** can be given a fixed (constant) value or be constrained (`CONSTRAINED`), in which case the corresponding data file must be in the `environmentalConstraints/` directory. Some variables can be calculated by the model (`CALC`) and some can be ignored (`NOTUSED`). The settings of the environment variables are set in the `modelConfiguration/environmentVariables.config` file.
+**Environment Variables** can be given a fixed (constant) value or be constrained (`CONSTRAINED`), in which case the corresponding data file must be in the `environmentalConstraints/` directory. Some variables can be calculated by the model (`CALC`) and some can be ignored (`NOTUSED`).
+
+By default, most environment variables are set to a fixed value (corresponding to Standard Conditions) or to `NOTUSED`. These settings can be modified in the `modelConfiguration/environmentVariables.config` file. 
+
+Standard Conditions:  
+Temperature = 25C  
+Pressure = 1 atm  
+Relative Humidity = 50%  
+Day, Month = 21 June
 
 Details of the environment variables, default values and acceptable settings are given below.
 
@@ -6,7 +14,7 @@ Details of the environment variables, default values and acceptable settings are
 
 ### M
 
-Number density of air (molecules cm-3)
+Number density of air (molecules cm-3).
 
 * fixed value
 * constrained
@@ -16,30 +24,30 @@ Default fixed value = 2.46e+19
 
 ### TEMP
 
-Ambient temperature (K)
+Ambient temperature (K).
 
 * fixed value
 * constrained
 
-Default fixed value = 298
+Default fixed value = 298.15
 
 ### H2O
 
-Water concentration (molecules cm-3)
+Water concentration (molecules cm-3).
 
 * fixed value
 * constrained
-* calculated - requires **RH** set to fixed value or CONSTRAINED
+* calculated - requires **RH** and **PRESS** set to fixed value or CONSTRAINED
 
-Default fixed value = 2.46e+17
+Default fixed value = 3.91e+17
 
 ## DEC
 
-Declination of the sun (radians)
+Sun declination (radians) is the angle between the center of the Sun and Earth's equatorial plane.
 
 * fixed value
 * constrained
-* calculated - requires date, latitude, longitude
+* calculated - requires **DAY, MONTH**
 
 Default fixed value = 0.41
 
@@ -47,7 +55,7 @@ Default fixed value = 0.41
 
 ### PRESS
 
-Ambient pressure (torr)
+Ambient pressure (torr).
 
 * fixed value
 * constrained
