@@ -10,9 +10,9 @@ Number density of air (molecules cm-3)
 
 * fixed value
 * constrained
-* calculated - requires PRESS set to constant value or CONSTRAINED
+* calculated - requires **PRESS** set to fixed value or CONSTRAINED
 
-Default = 2.46e+19
+Default fixed value = 2.46e+19
 
 ### TEMP
 
@@ -21,7 +21,29 @@ Ambient temperature (K)
 * fixed value
 * constrained
 
-Default value = 298
+Default fixed value = 298
+
+### H2O
+
+Water concentration (molecules cm-3)
+
+* fixed value
+* constrained
+* calculated - requires **RH** set to fixed value or CONSTRAINED
+
+Default fixed value = 2.46e+17
+
+## DEC
+
+Declination of the sun (radians)
+
+* fixed value
+* constrained
+* calculated - requires date, latitude, longitude
+
+Default fixed value = 0.41
+
+## Environment Variables (optional)
 
 ### PRESS
 
@@ -29,9 +51,9 @@ Ambient pressure (torr)
 
 * fixed value
 * constrained
-* calculated - requires M set to constant value or CONSTRAINED **(not implemented)**
+* ignored
 
-Default value = 101325
+Default value = NOTUSED
 
 ### RH
 
@@ -42,28 +64,6 @@ Relative humidity (%)
 * ignored
 
 Default value = NOTUSED
-
-### H2O
-
-Water concentration (molecules cm-3)
-
-* fixed value
-* constrained
-* calculated - requires RH set to constant value or CONSTRAINED
-
-Default value = 2.46e+17
-
-## DEC
-
-Declination of the sun (radians)
-
-* fixed value
-* constrained
-* calculated -- requires date, latitude, longitude
-
-Default value = 0.41
-
-## Environment Variables (optional)
 
 ### BOUNDARYLAYERHEIGHT
 
