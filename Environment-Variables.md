@@ -55,63 +55,59 @@ Default fixed value = 0.41
 
 ### PRESS
 
-Ambient pressure (torr).
+Ambient pressure (torr). It is required only if **M** and/or **H2O** are set to CALC.
 
 * fixed value
 * constrained
 * ignored
 
-Default value = NOTUSED
+Default = NOTUSED (-1)
 
 ### RH
 
-Relative humidity (%)
+Relative humidity (%). It is required only if **H2O** is set to CALC.
 
 * fixed value
 * constrained
 * ignored
 
-Default value = NOTUSED
+Default = NOTUSED (-1)
 
 ### BOUNDARYLAYERHEIGHT
 
-Allows user to set the boundary layer height (m) **currently in cm**
+Boundary Layer height (cm). Required only if the model includes emission or deposition processes.
 
 * fixed value
 * constrained
 * ignored
 
-Default value = NOTUSED
+Default = NOTUSED (-1)
 
 ### DILUTE
 
-Dilution rate (s-1)
+Dilution rate (s-1).
 
 * fixed value
 * constrained
 * ignored
 
-Default value = NOTUSED
+Default value = NOTUSED  (-1)
 
 ### JFAC
 
-Factor used to correct calculated photolysis rates e.g. to adjust for cloudiness
-
-Can be calculated by comparing a measured photolysis rate to that calculated by the model (currently only works for JNO2) requires JFAC species to be set and constraining data for this photolysis rate to be provided
+Factor used to correct calculated photolysis rates (e.g. to adjust for cloudiness). JFAC can be calculated by comparing a measured photolysis rate to that calculated by the model. This currently only works for jNO2 and requires a JFAC species to be set in `modelConfiguration/JFacSpecies.config` and constraining data for this photolysis rate (J4) in the `environmentConstraints/` directory.
 
 * fixed value
 * constrained
 * calculated
 
-Default value = 1
+Default fixed value = 1
 
 ### ROOFOPEN
 
-Flag to turn photolysis rates ON or OFF
-
-0=off, 1=on
+Flag to turn photolysis rates ON (0) or OFF (1).
 
 * fixed value
 * constrained
 
-Default value = 0
+Default fixed value = 0
