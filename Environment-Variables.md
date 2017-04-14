@@ -55,11 +55,11 @@ Default fixed value = 0.41
 
 ### PRESS
 
-Ambient pressure (torr). It is required only if **M** and/or **H2O** are set to CALC.
+Ambient pressure (mbar). It is required only if **M** and/or **H2O** are set to CALC.
 
 * fixed value
 * constrained
-* ignored
+* not used
 
 Default = NOTUSED (-1)
 
@@ -69,17 +69,17 @@ Relative humidity (%). It is required only if **H2O** is set to CALC.
 
 * fixed value
 * constrained
-* ignored
+* not used
 
 Default = NOTUSED (-1)
 
-### BOUNDARYLAYERHEIGHT
+### BLHEIGHT
 
 Boundary Layer height (cm). Required only if the model includes emission or deposition processes.
 
 * fixed value
 * constrained
-* ignored
+* not used
 
 Default = NOTUSED (-1)
 
@@ -89,7 +89,7 @@ Dilution rate (s-1).
 
 * fixed value
 * constrained
-* ignored
+* not used
 
 Default value = NOTUSED  (-1)
 
