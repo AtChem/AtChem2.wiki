@@ -10,7 +10,7 @@ The easiest way to get a working version of AtChem is the following:
 
 2. Move to the directory where you want to download the AtChem repository.
 
-3. `git clone https://github.com/AtChem/AtChem.git`
+3. `git clone https://github.com/AtChem/AtChem.git` (if using HTTPS) or `git clone git@github.com:AtChem/AtChem.git` (if using SSH).
 
 4. `cd AtChem`
 
