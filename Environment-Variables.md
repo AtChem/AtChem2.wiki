@@ -1,4 +1,4 @@
-**Environment Variables** can be given a fixed (constant) value or be constrained (`CONSTRAINED`), in which case the corresponding data file must be in the `environmentalConstraints/` directory. Some variables can be calculated by the model (`CALC`) and some can be ignored (`NOTUSED`).
+**Environment Variables** can be given a fixed (constant) value or be constrained (`CONSTRAINED`), in which case the corresponding data file must be in the `environmentalConstraints/` directory. Some variables can be calculated by the model (`CALC`) and some can be not used (`NOTUSED`).
 
 By default, most environment variables are set to a fixed value (corresponding to Standard Conditions) or to `NOTUSED`. These settings can be modified in the `modelConfiguration/environmentVariables.config` file. 
 
