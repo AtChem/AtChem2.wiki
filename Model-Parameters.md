@@ -1,9 +1,4 @@
-
-**job name**: Only use A-Z0-9_ characters and do not use spaces. The server will append an integer to the name to ensure that each job has a unique ID.
-
-**description**: This can be used to record any information you like about the model and is optional.
-
-***
+The **Model Parameters** and the **Solver Parameters** are set in the files `modelConfiguration/model.parameters` and `modelConfiguration/solver.parameters`, respectively.
 
 **number of steps** and **step size**: The total time of the model run is determined by the number of steps and the step size. The step size controls how often the concentration output is produced. To run a model for 2 hours with output every 5 minutes would require a step size 300s and 24 steps
 
