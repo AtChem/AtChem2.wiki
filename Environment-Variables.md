@@ -75,7 +75,7 @@ Default = NOTUSED (-1)
 
 ### BLHEIGHT
 
-Boundary Layer height (cm). Required only if the model includes emission or deposition processes.
+Boundary Layer height. It is required only if the model includes emission or deposition processes. It can be in meters or centimeters, depending on how those processes are parametrized in the mechanism file.
 
 * fixed value
 * constrained
