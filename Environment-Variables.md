@@ -105,9 +105,9 @@ Default fixed value = 1
 
 ### ROOFOPEN
 
-Flag to turn photolysis rates ON (0) or OFF (1).
+Flag to turn photolysis rates ON (1) or OFF (0).
 
 * fixed value
 * constrained
 
-Default fixed value = 0
+Default fixed value = 1
