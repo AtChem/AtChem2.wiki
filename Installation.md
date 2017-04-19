@@ -2,6 +2,7 @@ AtChem relies on the following dependencies:
 * A Fortran compiler (e.g. gfortran, ifort)
 * BLAS
 * LAPACK
+* numdiff
 * CVODE library (part of the [SUNDIALS](https://computation.llnl.gov/projects/sundials) library)
 
 The easiest way to get a working version of AtChem is the following:
@@ -10,7 +11,7 @@ The easiest way to get a working version of AtChem is the following:
 
 2. Move to the directory where you want to download the AtChem repository.
 
-3. `git clone https://github.com/AtChem/AtChem.git` (if using HTTPS) or `git clone git@github.com:AtChem/AtChem.git` (if using SSH).
+3. `git clone https://github.com/AtChem/AtChem.git` (if using HTTPS) or `git clone git@github.com:AtChem/AtChem.git` (if using SSH). Alternatively, download the zip file (https://github.com/AtChem/AtChem/archive/master.zip) and unzip it in a directory of choice.
 
 4. `cd AtChem`
 
