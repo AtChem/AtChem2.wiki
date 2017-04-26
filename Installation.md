@@ -7,7 +7,7 @@ AtChem relies on the following dependencies:
 
 The easiest way to get a working version of AtChem is the following:
 
-1. If they aren't already installed, install BLAS and LAPACK (using `sudo apt-get install libblas-dev liblapack-dev` or equivalent on Linux, MacOS should have them already installed at `/usr/lib/`).
+1. If they aren't already installed, install BLAS and LAPACK (using `sudo apt-get install libblas-dev liblapack-dev` or equivalent on Linux; macOS should have them already installed at `/usr/lib/`).
 
 2. Move to the directory where you want to download the AtChem repository.
 
