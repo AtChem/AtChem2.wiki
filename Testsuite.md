@@ -4,7 +4,7 @@ To begin using CI on code modifications, create a Pull Request on GitHub from yo
 
 Pull requests should only be merged once the Travis CI has completed with passes on both architectures. This is indicated by "All checks have passed".
 
-In order to run the testsuite on your local machine, just call `make test` from the main directory. This will build each test example in turn, and compare to the expected output, before outputting the results of the tests.
+In order to run the Testsuite on your local machine, just call `make test` from the main directory. This will build each test example in turn, and compare to the expected output, before outputting the results of the tests.
 
 ***
 
@@ -28,7 +28,7 @@ The CI tester performs the following on each architecture:
 
 ***
 
-To add a new test called 'foo' to the testsuite, do the following:
+To add a new test called 'foo' to the Testsuite, do the following:
 * add all the files mentioned above: 
   * `foo.fac` input file in `travis/tests`;
   * `foo.out.cmp` in `travis/tests`;
