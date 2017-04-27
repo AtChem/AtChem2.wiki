@@ -11,7 +11,7 @@ The easiest way to get a working version of AtChem is the following:
 
 1. Move to the directory where you want to download the AtChem repository.
 
-2. Invoke `git clone https://github.com/AtChem/AtChem.git` (if using HTTPS) or `git clone git@github.com:AtChem/AtChem.git` (if using SSH).  
+2. Call `git clone https://github.com/AtChem/AtChem.git` (if using HTTPS) or `git clone git@github.com:AtChem/AtChem.git` (if using SSH).  
 Alternatively, download the zip file from the master repository (https://github.com/AtChem/AtChem) and unzip it in a directory of choice.
 
 3. `cd AtChem`
@@ -20,7 +20,7 @@ Alternatively, download the zip file from the master repository (https://github.
 
 5. Run `./tools/build.sh mcm_subset.fac` to set up AtChem to use the the input file `mcm_subset.fac`, supplied as part of the repository for testing purposes.
 
-6. Run `make test` to build and run the testsuite and ensure that AtChem works as expected (N.B.: this requires numdiff to be installed, see [[Dependencies]]).
+6. Call `make test` to build and run the [[Testsuite]] and ensure that AtChem works as expected (N.B.: this requires numdiff to be installed, see [[Dependencies]]).
 
 7. To compile and run AtChem with default input and output configuration use `make; ./atchem`.
 
