@@ -6,7 +6,7 @@ Atchem compiles with GNU gfortran (version 4.8.5) and with Intel ifort (version 
 
 ## BLAS and LAPACK libraries
 
-BLAS and LAPACK are standard Fortran libraries for numerical linear algebra. They are typically located in `/usr/lib/`. On Linux/Unix they can be installed using `sudo apt-get install libblas-dev liblapack-dev` (or equivalent).
+BLAS and LAPACK are standard Fortran libraries for linear algebra. They are usually located in `/usr/lib/`. On Linux/Unix they can be installed using `sudo apt-get install libblas-dev liblapack-dev` (or equivalent, depending on the distribution).
 
 ## CVODE library
 
@@ -21,12 +21,10 @@ If LAPACK and BLAS are not in the default location (`/usr/lib/` on both Linux an
 
 ## numdiff (optional)
 
-numdiff is a program used to compare similar files. It is required only to run `make test` to check that AtChem has been properly installed (see [[Installation]]).
+numdiff is a program used to compare files. It is required only for `make test`, which checks that AtChem has been properly installed (see [[Installation]]).
 
-numdiff can be installed on the system (e.g., `sudo apt-get install numdiff`) or locally, in the `$HOME` directory, using the scripts in `AtChem/tools/install/` (see [[Installation]]):
+numdiff can be installed on the system (e.g., `sudo apt-get install numdiff`) or locally, in the `$HOME` directory, using the script in `AtChem/tools/install/` (see [[Installation]]):
 
-1. Edit `tools/install/install_numdiff_linux.sh` (or `tools/install/install_numdiff_osx.sh`) to set `FORT_COMP` to point to a Fortran compiler.
+1. Invoke `./tools/install_numdiff.sh /path/to/numdiff/installation/destination`.
 
-2. Invoke `./tools/install_numdiff_[linux/osx].sh /path/to/numdiff/installation/destination`.
-
-3. Add `/path/to/numdiff/installation/destination/bin` to the user `$PATH`.
+2. Add `/path/to/numdiff/installation/destination/bin` to the user `$PATH`.
