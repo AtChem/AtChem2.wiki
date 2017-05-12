@@ -18,7 +18,7 @@ This script is also used in the testsuite to check a few aspects of the styling.
 ## Specific recommendations
 * All **keywords** are lowercase, e.g. `if then`, `call`, `module`, `integer`, `real`, `only`, `intrinsic`. This also includes `(kind=XX)` and `(len=XX)` statements.
 * All **intrinsic** function names are lowercase, e.g. `trim`, 'adjustl', 'adjustr`.
-* **Relational operators** should use `>=`, `==` rather than `.GE.`, `.EQ.`.
+* **Relational operators** should use `>=`, `==` rather than `.GE.`, `.EQ.`, and surrounded by a single space.
 * `=` should be surrounded by one space when used as assignment, except in the cases of `(kind=XX)` and `(len=XX)` where no spaces should be used.
 * **Mathematical operators** should be surrounded by one space, e.g. `*`, `-`, `+`, `**`.
   * The case of scientific number notation requires no spaces around the `+` or `-`, e.g. `1.5e-9`.
