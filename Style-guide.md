@@ -27,7 +27,7 @@ This script is also used in the testsuite to check a few aspects of the styling.
 * **All procedures and modules** should include the 'implicit none' statement.
 * All variable **declarations** should include the `::` notation.
 * All procedure dummy arguments should include an **intent** statement in their declaration.
-* Brackets:
+* **Brackets**:
   * Opening brackets always have no space before them, except for `read`, `write`, `open`, `close` statements.
   * `call` statements, and the definitions of all procedures should contain **one** space inside the brackets before the first argument and after the last argument, e.g. `call function_name( arg1, arg2 )`, `subroutine subroutine_name( arg1 )`
   * Functions calls, and array indices have **no such space** before the first argument or after the last argument.
