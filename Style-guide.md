@@ -1,10 +1,9 @@
-In order to make the code more readable, we attempt to use a consistent style of coding. Two scripts, `tools/check_style.py` and `tools/fix_style.py`, work to help with keeping to this style. 
+In order to make the code more readable, we attempt to use a consistent style of coding. Two scripts, `tools/fix_style.py` and `tools/fix_indent.py`, work to help with keeping to this style. 
 
-`tools/fix_style.py` edits files in-place to try to be consistent with the style guide. However, this script is by no means infallible, and tends to make some unhelpful edits. When using this script (by invoking `python tools/fix_style.py filename`, it is strongly recommended to have a backup of the file to revert to in case this script wrongly edits.
+`tools/fix_style.py` edits files in-place to try to be consistent with the style guide (passing two arguments sends the output to the second argument, leaving the input file untouched, and is thus the safer option). However, this script is by no means infallible. When using this script (by invoking `python tools/fix_style.py filename`), it is strongly recommended to have a backup of the file to revert to in case this script wrongly edits.
+This script is also used in the testsuite to check a few aspects of the styling. This works by running the script over the source file and outputting to a `.cmp` file: if this copy matches the original file, then the test passes.
 
-`tools/check_style.py` is a less aggressive script, that only checks a very few aspects of the styling. This is used within the testsuite to check the style. This works by creating a version of the source file which has been edited to ensure it passes certain tests. If this copy matches the original file, then the test passes. This script is safe to use, as it only writes to a `.cmp` file rather than the original. However, this script also doesn't cover all aspects of styling, so may miss some things.
-
-Recommended usage is to only use `tools/fix_style.py` very infrequently, when making major changes, or when converting a source file from an old version. Otherwise, just use `tools/check_style.py` before submitting each PR, to check it meets those aspects of the style guide.
+`tools/fix_indent.py` works similarly, but checks and corrects the indentation level of each line of code. This is also used within the testsuite.
 
 ***
 # Style guide recommendations
@@ -28,5 +27,7 @@ Recommended usage is to only use `tools/fix_style.py` very infrequently, when ma
 * **All procedures and modules** should include the 'implicit none' statement.
 * All variable **declarations** should include the `::` notation.
 * All procedure dummy arguments should include an **intent** statement in their declaration.
-* `call` statements, and the definitions of all procedures should contain **one** space inside the brackets before the first argument and after the last argument, e.g. `call function_name( arg1, arg2 )`, `subroutine subroutine_name( arg1 )`
-* Functions calls, and array indices have **no such space** before the first argument or after the last argument.
+* Brackets:
+  * Opening brackets always have no space before them, except for `read`, `write`, `open`, `close` statements.
+  * `call` statements, and the definitions of all procedures should contain **one** space inside the brackets before the first argument and after the last argument, e.g. `call function_name( arg1, arg2 )`, `subroutine subroutine_name( arg1 )`
+  * Functions calls, and array indices have **no such space** before the first argument or after the last argument.
