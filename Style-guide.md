@@ -23,7 +23,6 @@ This script is also used in the testsuite to check a few aspects of the styling.
 * **Mathematical operators** should be surrounded by one space, e.g. `*`, `-`, `+`, `**`.
   * The case of scientific number notation requires no spaces around the `+` or `-`, e.g. `1.5e-9`.
 * **Variables** begin with lowercase, while **procedures** (that is, subroutines and functions) begin with uppercase. An exception is **third-party functions**, which should be uppercase. Use either CamelCase or underscores to write multiple-word identifiers.
-* Capitalise names of **constants** (Fortran calls these `parameter`s), e.g. `DP`, `NPI`.
 * **All procedures and modules** should include the 'implicit none' statement.
 * All variable **declarations** should include the `::` notation.
 * All procedure dummy arguments should include an **intent** statement in their declaration.
