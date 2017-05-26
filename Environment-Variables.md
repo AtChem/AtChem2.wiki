@@ -61,7 +61,7 @@ Ambient pressure (mbar).
 * constrained - requires **M** set to CALC
 * calculated - requires **M** set to fixed value or CONSTRAINED
 
-Default = NOTUSED (-1)
+Default = CALC
 
 ### RH
 
