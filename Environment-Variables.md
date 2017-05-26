@@ -12,16 +12,6 @@ Details of the environment variables, default values and acceptable settings are
 
 ## Environment Variables (required)
 
-### M
-
-Number density of air (molecules cm-3).
-
-* fixed value - requires **PRESS** set to CALC
-* constrained - requires **PRESS** set to CALC
-* calculated - requires **PRESS** set to fixed value or CONSTRAINED
-
-Default fixed value = 2.46e+19
-
 ### TEMP
 
 Ambient temperature (K).
@@ -31,13 +21,22 @@ Ambient temperature (K).
 
 Default fixed value = 298.15
 
+### PRESS
+
+Ambient pressure (mbar).
+
+* fixed value
+* constrained
+
+Default fixed value = 1013.25
+
 ### H2O
 
 Water concentration (molecules cm-3).
 
 * fixed value
 * constrained
-* calculated - requires **RH** and **PRESS** set to fixed value or CONSTRAINED
+* calculated - requires **RH** set to fixed value or CONSTRAINED
 
 Default fixed value = 3.91e+17
 
@@ -52,16 +51,6 @@ Sun declination (radians) is the angle between the center of the Sun and Earth's
 Default fixed value = 0.41
 
 ## Environment Variables (optional)
-
-### PRESS
-
-Ambient pressure (mbar).
-
-* fixed value - requires **M** set to CALC
-* constrained - requires **M** set to CALC
-* calculated - requires **M** set to fixed value or CONSTRAINED
-
-Default = CALC
 
 ### RH
 
