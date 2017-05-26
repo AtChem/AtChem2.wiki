@@ -55,12 +55,11 @@ Default fixed value = 0.41
 
 ### PRESS
 
-Ambient pressure (mbar). It is needed only if **M** is set to CALC, otherwise should be NOTUSED.
+Ambient pressure (mbar).
 
-* fixed value
-* constrained
+* fixed value - requires **M** set to CALC
+* constrained - requires **M** set to CALC
 * calculated - requires **M** set to fixed value or CONSTRAINED
-* not used
 
 Default = NOTUSED (-1)
 
