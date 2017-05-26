@@ -16,8 +16,8 @@ Details of the environment variables, default values and acceptable settings are
 
 Number density of air (molecules cm-3).
 
-* fixed value
-* constrained
+* fixed value - requires **PRESS** set to CALC
+* constrained - requires **PRESS** set to CALC
 * calculated - requires **PRESS** set to fixed value or CONSTRAINED
 
 Default fixed value = 2.46e+19
