@@ -1,4 +1,4 @@
-The **Model Parameters** and the **Solver Parameters** are set in the files `modelConfiguration/model.parameters` and `modelConfiguration/solver.parameters`, respectively.
+The **Model Parameters** are set in the file `modelConfiguration/model.parameters`, and these define many aspects of the model setup. See [Solver parameters](https://github.com/AtChem/AtChem/wiki/Solver-parameters) for the parameters that define the solver behaviour.
 
 **number of steps** and **step size**: The total time of the model run is determined by the number of steps and the step size. The step size controls how often the concentration output is produced. To run a model for 2 hours with output every 5 minutes would require a step size 300s and 24 steps
 
