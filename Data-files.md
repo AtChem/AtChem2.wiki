@@ -8,11 +8,11 @@ If there are no peroxy radicals, an empty sum should be used. Lines which do not
 
 Below is an example of a very simple mechanism file. The mechanism described contains only one reaction, A–>C occuring with reaction rate 1E-4 and there are no peroxy radicals.
 
-* ------------------------------------------------------------------- *;
-* SIMPLEST MECHANISM                                                  *;
-* ------------------------------------------------------------------- *;
-RO2 =;
-% 1e-4 : A = C ;
+    * ------------------------------------------------------------------- *;
+    * SIMPLEST MECHANISM                                                  *;
+    * ------------------------------------------------------------------- *;
+    RO2 =;
+    % 1e-4 : A = C ;
 
 A more complex example of mechanism file can be viewed here. Subset mechanisms from the MCM website should be downloaded in Facsimile format and are suitable for direct input to the model.
 
@@ -20,13 +20,13 @@ A more complex example of mechanism file can be viewed here. Subset mechanisms f
 
 Mandatory. This file must have extension “.config”. It should contain two columns: first with MCM names of the species and second with the concentration in molecules cm-3. Concentration of -1 means end of input – anything following will be ignored. An example of initial concentration file is below.
 
- O          2192.515962496984
- O3         5.356756840167577E+11
- NO3        14010.124722567038
-end         -1
-all below is ignored
- NO         1.0992718929324424E+8
- NO2        1.8473660738403264E+09
+    O          2192.515962496984
+    O3         5.356756840167577E+11
+    NO3        14010.124722567038
+    end         -1
+    all below is ignored
+    NO         1.0992718929324424E+8
+    NO2        1.8473660738403264E+09
 
 Any species not included in this file will initialize with a default value of 0. It is not necessary to initialize species which are going to be constrained. Environmental variables have separate input fields below and should not be included in this file.
 
