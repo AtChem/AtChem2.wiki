@@ -19,6 +19,12 @@ If LAPACK and BLAS are not in the default location (`/usr/lib/` on both Linux an
 
 3. Run `./tools/install_cvode_[linux/osx].sh /path/to/cvode/installation/destination`. Check that this worked, and you have a working CVODE installation at `/path/to/cvode/installation/destination/cvode`.
 
+## openlibm library
+
+openlibm is a portable version of the libm library. Installing this and linking against it allows reproducible results by ensuring the same implementation of several mathematical functions across platforms.
+
+Just run `./tools/install/install_open_libm .` from the main AtChem directory (note the dot in the command).
+
 ## numdiff (optional)
 
 numdiff is a program used to compare files. It is required only for `make test`, which checks that AtChem has been properly installed (see [[Installation]] and [[Testsuite]]).
