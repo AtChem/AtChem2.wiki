@@ -3,6 +3,7 @@ AtChem requires the following dependencies:
 * Fortran compiler
 * BLAS & LAPACK
 * CVODE library
+* openlibm library (optional, but recommended for reproducibility, and necessary for tests to pass)
 * numdiff (optional)
 
 Some of these dependencies may already be installed on your system. If not, see the instructions on the [[Dependencies]] page:
