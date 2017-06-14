@@ -6,7 +6,7 @@ AtChem requires the following dependencies:
 * openlibm library (optional, but recommended for reproducibility, and necessary for tests to pass)
 * numdiff (optional)
 
-Some of these dependencies may already be installed on your system. If not, see the instructions on the [[Dependencies]] page:
+Some of these dependencies may already be installed on your system. If not, see the instructions on the [[Dependencies]] page.
 
 The easiest way to get a working version of AtChem is the following:
 
