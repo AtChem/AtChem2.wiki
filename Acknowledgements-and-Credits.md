@@ -9,8 +9,8 @@
 * Jenny Young
 
 ### University of Leicester
-* Samuel Cox
-* Roberto Sommariva (also **University of Birmingham**)
+* Sam Cox
+* Roberto Sommariva (also at **University of Birmingham**)
 
 ### University of York / NCAS
 * Andrew Rickard
