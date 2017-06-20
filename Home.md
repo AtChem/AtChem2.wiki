@@ -6,7 +6,7 @@ Bug reports, suggestions and contributions are welcome. In order to contribute t
 
 ***
 
-To install and run AtChem follow the instructions on the [[Installation]] and [[Dependencies]] pages.
+To install and run AtChem follow the instructions on the [[1. Installation]] and [[1.1 Dependencies]] pages.
 
 ***
 
