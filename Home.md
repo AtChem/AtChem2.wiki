@@ -14,4 +14,5 @@ To install and run AtChem2 follow the instructions on the [[Installation|1. Inst
 
 A tutorial with examples and exercises is available at http://mcm.leeds.ac.uk/MCMv3.3.1/atchem/tutorial_intro.htt. A help page with detailed instructions and description of the model parameters and variables is available at https://atchem.leeds.ac.uk/webapp/run/help.html.
 
-**AtChem2** is a development of **AtChem online**, redesigned to run larger simulations and with an improved user interface.
+**AtChem2** is a development of **AtChem online**, redesigned to run larger simulations and with an improved user interface. Includes a  complete rewrite of code base to modern Fortran standards, test suite, version control.
+
