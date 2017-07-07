@@ -1,4 +1,4 @@
-**AtChem2** is a modelling software developed from the web application [[AtChem online]]. AtChem2 is designed to run box-models using the Master Chemical Mechanism (MCM, http://mcm.leeds.ac.uk/MCM/), but it can be used with any chemical mechanism in the FACSIMILE format.
+**AtChem2** is a modelling software developed from the web application [[AtChem online|https://atchem.leeds.ac.uk/webapp/]]. AtChem2 is designed to run box-models using the Master Chemical Mechanism (MCM, http://mcm.leeds.ac.uk/MCM/), but it can be used with any chemical mechanism in the FACSIMILE format.
 
 AtChem2 is open source. The contributors to **AtChem online** and **AtChem2**  are listed in the [[Acknowledgements and Credits]] page.
 
