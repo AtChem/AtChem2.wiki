@@ -1,24 +1,20 @@
-## Contributors
+**AtChem online** was developed at the [University of Leeds](https://www.leeds.ac.uk) in 2009-2012 by:
 
-### University of Leeds
-* Kasia Borońska
-* Peter Jimack
 * Chris Martin
-* Mike Pilling
-* David Waller
+* Kasia Boronska
 * Jenny Young
+* Peter Jimack
+* Mike Pilling
 
-### University of Leicester
+Andrew Rickard (NCAS), Monica Vazquez Moreno (CEAM), David Waller (University of Leeds)
+
+**AtChem2** was developed from the **AtChem online** codebase at the [University of Leicester](https://le.ac.uk) in 2017 by:
+
 * Sam Cox
-* Roberto Sommariva (also at **University of Birmingham**)
-
-### University of York / NCAS
-* Andrew Rickard
-
-### CEAM
-* Monica Vázquez Moreno
+* Roberto Sommariva (also at [University of Birmingham](https://www.birmingham.ac.uk))
 
 ## Funding
-* EUROCHAMP http://www.eurochamp.org/
-* NERC http://www.nerc.ac.uk/
-* University of Leicester http://le.ac.uk/
+
+* EUROCHAMP: http://www.eurochamp.org/
+* Natural Environment Research Council (NERC): http://www.nerc.ac.uk/
+* University of Leicester Research Software Engineering Team (ReSET)
