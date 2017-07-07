@@ -6,9 +6,9 @@
 * Peter Jimack
 * Mike Pilling
 
-Andrew Rickard (NCAS), Monica Vazquez Moreno (CEAM), David Waller (University of Leeds)
+Model evaluation, development of inputs/outputs and testing were done by Andrew Rickard (NCAS) and Monica Vazquez Moreno (CEAM); technical support was provided by David Waller (University of Leeds).
 
-**AtChem2** was developed from the **AtChem online** codebase at the [University of Leicester](https://le.ac.uk) in 2017 by:
+**AtChem2** was developed from the **AtChem online** codebase (rev.146) at the [University of Leicester](https://le.ac.uk) in 2017 by:
 
 * Sam Cox
 * Roberto Sommariva (also at [University of Birmingham](https://www.birmingham.ac.uk))
