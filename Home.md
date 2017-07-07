@@ -2,7 +2,7 @@
 
 AtChem2 is open source. The contributors to **AtChem online** and **AtChem2**  are listed in the [[Acknowledgements and Credits]] page.
 
-Bug reports, suggestions and contributions are welcome. In order to contribute to the repository, please fork AtChem2/AtChem2 to a local repository, make your edits on a branch, and then submit a pull request.
+Bug reports, suggestions and contributions are welcome. In order to contribute to the repository, please fork AtChem/AtChem2 to a local repository, make your edits on a branch, and then submit a pull request.
 
 ***
 
