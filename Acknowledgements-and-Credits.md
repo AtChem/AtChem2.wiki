@@ -1,6 +1,6 @@
 **AtChem online** was developed at the [University of Leeds](https://www.leeds.ac.uk) in 2009-2012 by:
 
-* Chris Martin
+* Chris Martin http://etheses.whiterose.ac.uk/1596/
 * Kasia Boronska
 * Jenny Young
 * Peter Jimack
