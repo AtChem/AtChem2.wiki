@@ -21,7 +21,7 @@ Additional contributions by:
 * [Vasilis Matthaios](https://github.com/kailas29)
 * [Marios Panagi](https://github.com/mpanagi)
 
-Thanks to H. Stark for providing data to test the photolysis rates subroutines.
+Thanks to Harald Stark (University of Colorado-Boulder, USA) for providing data to test the photolysis rates subroutines.
 
 ***
 
