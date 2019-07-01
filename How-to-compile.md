@@ -1,7 +1,15 @@
 # Compilation
 
+## version 1.1.*
+
 ```
 ./tools/build.sh model/mechanism.fac src/gen/ model/configuration/ mcm/
+```
+
+## version 1.0 and earlier
+
+```
+./tools/build.sh ./path/to/mechanism.fac ./src/ ./path/to/modelConfiguration/
 ```
 
 # Execution
