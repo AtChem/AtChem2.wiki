@@ -1,8 +1,8 @@
-Atchem2 is compiled using the script `build.sh` in the `tools/` directory. The script takes 3 or 4 arguments, depending on the version of AtChem2, which must be provided in the correct order.
+Atchem2 is compiled with the script `build.sh`, located in the `tools/` directory. Depending on the version of AtChem2, the `build.sh` script takes 3 or 4 arguments, which must be provided in the correct order.
 
 ## version 1.1.*
 
-The script `build.sh` takes 4 arguments:
+`build.sh` has 4 arguments:
 
 1. path to the chemical mechanism file (`.fac`)
 1. path to the auto-generated Fortran files directory - default: `src/gen/`
@@ -18,7 +18,7 @@ The script `build.sh` takes 4 arguments:
 
 ## version 1.0 and earlier
 
-The script `build.sh` takes 3 arguments:
+`build.sh` has 3 arguments:
 
 1. path to the chemical mechanism file (`.fac`)
 1. path to the Fortran source files directory - default: `src/`
