@@ -10,7 +10,10 @@ The script `build.sh` takes 4 arguments:
 1. path to the MCM data files directory - default: `mcm/`
 
 ```
-./tools/build.sh ./model/mechanism.fac ./src/gen/ ./model/configuration/ ./mcm/
+./tools/build.sh ./model/mechanism.fac
+                 ./src/gen/
+                 ./model/configuration/
+                 ./mcm/
 ```
 
 ## version 1.0 and earlier
@@ -22,5 +25,7 @@ The script `build.sh` takes 3 arguments:
 1. path to the model configuration directory - default: `modelConfiguration/`
 
 ```
-./tools/build.sh ./mechanism.fac ./src/ ./modelConfiguration/
+./tools/build.sh ./mechanism.fac
+                 ./src/
+                 ./modelConfiguration/
 ```
