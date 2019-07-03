@@ -1,4 +1,4 @@
-Atchem2 is compiled with the script `build.sh`, located in the `tools/` directory. Depending on the version of AtChem2, the `build.sh` script takes 3 or 4 positional arguments (i.e., the arguments must be provided in a precise order).
+AtChem2 is compiled with the script `build.sh`, located in the `tools/` directory. Depending on the version of AtChem2, the `build.sh` script takes 3 or 4 positional arguments (i.e., the arguments must be provided in a precise order).
 
 ## version 1.1.*
 
