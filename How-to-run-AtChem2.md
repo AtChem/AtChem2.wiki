@@ -1,11 +1,23 @@
 The `atchem2` executable takes a number of arguments, which indicate the location of the configuration files, of the model constraints and of the output files.
 
-In **AtChem2 v1.1.1** (and previous versions), the `atchem2` executable requires the arguments to be provided in a precise order (positional arguments). From **AtChem2 v1.2**, a system of flags is used to pass the arguments to the `atchem2` executable.
+In **v1.1.1** and previous versions, the `atchem2` executable requires the arguments to be provided in a precise order (positional arguments). From **v1.2**, a system of flags is used to pass the arguments to the `atchem2` executable.
 
 ## version 1.2
 
-Rather than positional arguments, the atchem executable now takes `--model`, `--output`, `--reactionRates`, `--configuration`, `--constraints`, `--env_constraints`, `--photo_constraints`, `--spec_constraints`, `--mcm`, and `--shared-lib`.
+`atchem2` has 10 flags:
 
+1. `--model`: path to the model directory
+2. `--output`: path to the output directory
+3. `--reactionRates`: path to the output reaction rates directory
+4. `--configuration`: path to the model configuration directory
+5. `--constraints`: path to the constraints directory
+6. `--spec_constraints`: path to the chemical constraints directory
+7. `--env_constraints`: path to the environment constraints directory
+8. `--photo_constraints`: path to the photolysis constraints directory
+9. `--mcm`: path to the MCM data files directory
+10. `--shared-lib`: path to the `mechanism.so` shared library
+
+In addition, the `--help` flag displays a help message showing the usage.
 
 ```
                                                                       ./atchem2
@@ -34,8 +46,6 @@ we can run
 ./atchem2 --constraints=model2/constraints
 ```
 as most are the default locations, apart from the constraints all being held under `model2/constraints`.
-
-Finally, using the `--help` flag will display a help message showing the usage, and then exit.
 
 ## version 1.1.*
 
