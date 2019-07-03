@@ -1,5 +1,7 @@
 The `atchem2` executable takes a number of arguments, which indicate the location of the configuration files, of the model constraints and of the output files.
 
+In **AtChem2 v1.1.1** (and previous versions), the `atchem2` executable requires the arguments to be provided in a precise order (positional arguments). From **AtChem2 v1.2**, a system of flags is used to pass the arguments to the `atchem2` executable.
+
 ## version 1.2
 
 Rather than positional arguments, the atchem executable now takes `--model`, `--output`, `--reactionRates`, `--configuration`, `--constraints`, `--env_constraints`, `--photo_constraints`, `--spec_constraints`, `--mcm`, and `--shared-lib`.
@@ -35,10 +37,9 @@ as most are the default locations, apart from the constraints all being held und
 
 Finally, using the `--help` flag will display a help message showing the usage, and then exit.
 
-
 ## version 1.1.*
 
-`atchem2` has 7 arguments, which must be provided in the correct order:
+`atchem2` has 7 positional arguments:
 
 1. path to the output directory - default = `model/output/`
 2. path to the output reaction rates directory - default = `model/output/reactionRates/`
@@ -54,7 +55,7 @@ Finally, using the `--help` flag will display a help message showing the usage, 
 
 ## version 1.0 and earlier
 
-`atchem2` has 5 arguments, which must be provided in the correct order:
+`atchem2` has 5 positional arguments:
 
 1. path to the output directory - default = `modelOutput/`
 2. path to the output reaction rates directory - default = `instantaneousRates/`
