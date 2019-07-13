@@ -3,9 +3,9 @@
 
 * Fortran compiler: GNU `gfortran` or Intel `ifort`
 * Python, cmake, Ruby (optional)
-* BLAS and LAPACK
+* BLAS, LAPACK
 
-## Install the dependencies
+## Dependencies
 
 The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-libraries`) using the scripts in the `tools/install/` directory.
 
@@ -15,7 +15,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ./tools/install/install_openlibm.sh ~/atchem-libraries/
   ```
 
-* numdiff (only required to run the test suite) may already be installed. If not, it can be installed locally in the _dependencies directory_:
+* numdiff (only required to run the test suite) may already be installed on the system. If not, it can be installed locally in the _dependencies directory_:
   ```
   ./tools/install/install_numdiff.sh ~/atchem-libraries/numdiff/
   ```
@@ -26,9 +26,9 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ./tools/install/install_fruit.sh ~/atchem-libraries/
   ```
 
-## Install AtChem2
+## Installation
 
-1. Execute:
+1. After installing the dependencies, execute:
 
    ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
 
@@ -39,11 +39,13 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 2. Edit `./Makefile` to set the correct paths to CVODE, openlibm and (optionally) FRUIT.
 
 3. To test the installation, compile and run the example mechanism:
+
    * for v1.2:
        ```
        ./tools/build.sh ./mcm/mechanism_test.fac
        ./atchem2
        ```
+
    * for v1.1.1 and earlier:
        ```
        ./tools/build.sh ./mcm/mechanism_test.fac
@@ -52,7 +54,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
 ### Note for macOS users
 
-When you first run AtChem2, you may receive an error message like this:
+When AtChem2 is run for the first time, it may give an error like this:
 
 ```
 dyld: Library not loaded: @rpath/libsundials_cvode.2.dylib
@@ -67,4 +69,6 @@ In this case, type at the terminal prompt the following command (change the path
 export DYLD_LIBRARY_PATH=$(HOME)/atchem-libraries/cvode/lib
 ```
 
-To make it permanent, add the command to your `~/.bash_profile` file. Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) to hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
+To make it permanent, add the command to your `~/.bash_profile` file.
+
+Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) and hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
