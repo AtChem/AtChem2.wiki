@@ -7,23 +7,64 @@
 
 ## Install the dependencies
 
-The dependencies are installed using the scripts in the `tools/install/` directory
+The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-libraries`) using the scripts in the `tools/install/` directory.
 
-* CVODE and openlibm
+* CVODE and openlibm:
   ```
   ./tools/install/install_cvode.sh ~/atchem-libraries/
   ./tools/install/install_openlibm.sh ~/atchem-libraries/
   ```
-* numdiff (optional)
+
+* numdiff (only required to run the test suite) may already be installed. If not, it can be installed locally in the _dependencies directory_:
   ```
   ./tools/install/install_numdiff.sh ~/atchem-libraries/numdiff/
-  PATH=$PATH:$HOME/atchem-libraries/numdiff/bin
   ```
-* FRUIT (optional)
+  then add `PATH=$PATH:$HOME/atchem-libraries/numdiff/bin` to `.bash_profile`
+
+* FRUIT (only required to run the test suite):
   ```
   ./tools/install/install_fruit.sh ~/atchem-libraries/
   ```
 
+## Install AtChem2
 
+1. Execute:
 
+   ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
 
+   OR
+
+   ```cp ./tools/Makefile ./Makefile``` (v1.1.1 and earlier)
+
+2. Edit `./Makefile` to set the correct paths to CVODE, openlibm and (optionally) FRUIT.
+
+3. To test the installation, compile and run the example mechanism:
+   * for v1.2:
+       ```
+       ./tools/build.sh ./mcm/mechanism_test.fac
+       ./atchem2
+       ```
+   * for v1.1.1 and earlier:
+       ```
+       ./tools/build.sh ./mcm/mechanism_test.fac
+       ./atchem2
+       ```
+
+### Note for macOS users
+
+When you first run AtChem2, you may receive an error message like this:
+
+```
+dyld: Library not loaded: @rpath/libsundials_cvode.2.dylib
+Referenced from: /Users/username/AtChem2/./atchem2
+Reason: image not found
+Abort trap: 6
+```
+
+In this case, type at the terminal prompt the following command (change the path to the CVODE library as appropriate):
+
+```
+export DYLD_LIBRARY_PATH=$(HOME)/atchem-libraries/cvode/lib
+```
+
+To make it permanent, add the command to your `~/.bash_profile` file. Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) to hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
