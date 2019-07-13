@@ -1,10 +1,10 @@
 The `atchem2` executable takes a number of arguments, which indicate the location of the configuration files, of the model constraints and of the output files.
 
-In **v1.1.1** and previous versions, the `atchem2` executable requires the arguments to be provided in a precise order (positional arguments). From **v1.2**, a system of flags is used to pass the arguments to the `atchem2` executable.
+In AtChem2 **v1.1.1** and previous versions, the arguments have to be provided in a precise order (positional arguments). From **v1.2**, a system of flags is used to pass the arguments to the `atchem2` executable (named arguments).
 
 ## version 1.2
 
-`atchem2` has 10 flags:
+`atchem2` has 10 named arguments:
 
 1. `--model`: path to the model directory
 2. `--output`: path to the output directory
@@ -17,22 +17,24 @@ In **v1.1.1** and previous versions, the `atchem2` executable requires the argum
 9. `--mcm`: path to the MCM data files directory
 10. `--shared-lib`: path to the `mechanism.so` shared library
 
-In addition, the `--help` flag displays a help message showing the usage.
+In addition, the `--help` flag displays a help message.
+
+If a flag is not specified, AtChem2 will assume the default values, following this scheme:
 
 ```
                                                                       ./atchem2
                                                                           |
-                                        +---------------------------------+-------------------+
-                                        |                                 |                   |
-                                    model_dir                          mcm_dir        shared_lib_dir
+                                        +---------------------------+-------------------+
+                                        |                           |                   |
+                                    --model=`model/`           --mcm=`mcm/`  --shared_lib=`mechanism.so`
                                         | 
-        +-------------------------------+--------------------------+
-        |                               |                          |
-    output_dir                  configuration_dir           constraints_dir
-        |                                                          |
-reactionRates_dir                         +------------------------+--------------------------+
-                                          |                        |                          |
-                                 env_constraints_dir     photo_constraints_dir     species_constraints_dir
+        +-------------------------------+------------------------------------------------------+
+        |                               |                                                      |
+    --output=`model/output/`      --configuration=`model/configuration/`           --constraints=`model/constraints/`
+        |                                                                                      |
+reactionRates=`model/output/reactionRates/`                    +------------------------+--------------------------+
+                                                               |                        |                          |
+                                       env_constraints=`model/constraints/environment`     photo_constraints=`model/constraints/photolysis`     species_constraints=`model/constraints/species`
 ```
 
 and the inputs 'cascade down', e.g. setting `--constraints=path/to/cons` will make atchem look under that for the 3 constraints subdirectories unless their own flag is also supplied.
