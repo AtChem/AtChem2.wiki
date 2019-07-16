@@ -1,13 +1,14 @@
+AtChem2 can be installed on Unix/Linux or macOS systems. Download the latest stable release at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the zip file with the development version (`master branch`) or use **git** to clone the repository.
 
 ## Requirements
 
-* Fortran compiler: GNU `gfortran` or Intel `ifort`
-* Python, cmake, Ruby (optional)
-* BLAS, LAPACK
+* Fortran compiler: GNU `gfortran` or Intel `ifort`.
+* Python, cmake, Ruby (optional).
+* BLAS, LAPACK.
 
 ## Dependencies
 
-The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-libraries`) using the scripts in the `tools/install/` directory.
+The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-libraries/`) using the scripts in the `tools/install/` directory.
 
 * CVODE and openlibm:
   ```
@@ -19,9 +20,9 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ```
   ./tools/install/install_numdiff.sh ~/atchem-libraries/numdiff/
   ```
-  then add `PATH=$PATH:$HOME/atchem-libraries/numdiff/bin` to `.bash_profile`
+  Add `PATH=$PATH:$HOME/atchem-libraries/numdiff/bin` to the `.bash_profile` file.
 
-* FRUIT (only required to run the test suite):
+* FRUIT (only required to run the test suite, needs Ruby):
   ```
   ./tools/install/install_fruit.sh ~/atchem-libraries/
   ```
@@ -48,7 +49,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
    * for v1.1.1 and earlier:
        ```
-       ./tools/build.sh ./mcm/mechanism_test.fac
+       ./tools/build.sh ./tools/mcm_example.fac
        ./atchem2
        ```
 
@@ -69,6 +70,6 @@ In this case, type at the terminal prompt the following command (change the path
 export DYLD_LIBRARY_PATH=$(HOME)/atchem-libraries/cvode/lib
 ```
 
-To make it permanent, add the command to your `~/.bash_profile` file.
+To make it permanent, add the command to the `~/.bash_profile` file.
 
 Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) and hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
