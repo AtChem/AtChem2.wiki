@@ -1,5 +1,7 @@
 AtChem2 can be installed on Unix/Linux or macOS systems. Download the latest stable release at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the zip file with the development version (`master branch`) or use **git** to clone the repository.
 
+**_For more information, see the AtChem2 manual in the `doc/` directory._**
+
 ## Requirements
 
 * Fortran compiler: GNU `gfortran` or Intel `ifort`.
@@ -39,7 +41,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
 2. Edit `./Makefile` to set the correct paths to CVODE, openlibm and (optionally) FRUIT.
 
-3. To test the installation, compile and run the example mechanism:
+3. To test the installation, [[compile|How-to-compile-AtChem2]] and [[run|How-to-run-AtChem2]] the example mechanism:
 
    * for v1.2:
        ```
