@@ -1,6 +1,8 @@
 Feedback, bug reports, comments and suggestions are welcome. Please check [this page](https://github.com/AtChem/AtChem2/issues) for a list of known and current issues, and [this page](https://github.com/AtChem/AtChem2/projects/1) for the development roadmap of Atchem2.
 
-If you want to contribute to the model development, the best way is to use **git**. A basic level of [knowledge of git](https://swcarpentry.github.io/git-novice/) is _required_. A style guide is available for code contributions in the AtChem2 manual (see the `doc/` directory). The procedure to contribute code is described below.
+If you want to contribute to the development of AtChem2, the best way is to use **git**. Coding guidelines are included in the AtChem2 manual (see the `doc/` directory) and scripts to check the formatting and the style of the code are available in the `tools/` directory.
+
+The procedure to contribute code is described below:
 
 1. Fork the official repository (`AtChem/AtChem2`) to your github account (`username/AtChem2`).
 
