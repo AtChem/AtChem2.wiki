@@ -22,7 +22,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ```
   ./tools/install/install_numdiff.sh ~/atchem-libraries/numdiff/
   ```
-  Add `PATH=$PATH:$HOME/atchem-libraries/numdiff/bin` to the `.bash_profile` file.
+  Add `PATH=$PATH:$HOME/atchem-libraries/numdiff/bin` to the `.bash_profile` (or `.profile`) file.
 
 * FRUIT (only required to run the test suite, needs Ruby):
   ```
@@ -31,7 +31,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
 ## Installation
 
-1. After installing the dependencies, execute:
+1. After installing the dependencies, copy the example `Makefile` to the AtChem2 _main directory_:
 
    ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
 
@@ -45,7 +45,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
    * for v1.2:
        ```
-       ./tools/build.sh ./mcm/mechanism_test.fac
+       ./build/build.sh ./mcm/mechanism_test.fac
        ./atchem2
        ```
 
