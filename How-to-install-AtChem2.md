@@ -10,23 +10,23 @@ AtChem2 can be installed on Unix/Linux or macOS systems. Download the latest sta
 
 ## Dependencies
 
-The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-libraries/`) using the scripts in the `tools/install/` directory.
+The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-lib/`) using the scripts in the `tools/install/` directory.
 
 * CVODE and openlibm:
   ```
-  ./tools/install/install_cvode.sh ~/atchem-libraries/
-  ./tools/install/install_openlibm.sh ~/atchem-libraries/
+  ./tools/install/install_cvode.sh ~/atchem-lib/
+  ./tools/install/install_openlibm.sh ~/atchem-lib/
   ```
 
 * numdiff (only required to run the test suite) may already be installed on the system. If not, it can be installed locally in the _dependencies directory_:
   ```
-  ./tools/install/install_numdiff.sh ~/atchem-libraries/numdiff/
+  ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
-  Add `PATH=$PATH:$HOME/atchem-libraries/numdiff/bin` to the `.bash_profile` (or `.profile`) file.
+  Add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to the `.bash_profile` (or `.profile`) file.
 
 * FRUIT (only required to run the test suite, needs Ruby):
   ```
-  ./tools/install/install_fruit.sh ~/atchem-libraries/
+  ./tools/install/install_fruit.sh ~/atchem-lib/
   ```
 
 ## Installation
@@ -69,7 +69,7 @@ Abort trap: 6
 In this case, type at the terminal prompt the following command (change the path to the CVODE library as appropriate):
 
 ```
-export DYLD_LIBRARY_PATH=$(HOME)/atchem-libraries/cvode/lib
+export DYLD_LIBRARY_PATH=$(HOME)/atchem-lib/cvode/lib
 ```
 
 To make it permanent, add the command to the `~/.bash_profile` file.
