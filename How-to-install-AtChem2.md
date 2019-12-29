@@ -18,13 +18,13 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ./tools/install/install_openlibm.sh ~/atchem-lib/
   ```
 
-* numdiff (only required to run the Test Suite) may already be installed. If not, it can be installed locally in the _dependencies directory_:
+* numdiff is only required to run the Test Suite. It may already be present on the system, otherwise it can be installed locally in the _dependencies directory_:
   ```
   ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
-  Add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` (or `.profile`).
+  Add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` or `.profile`.
 
-* FRUIT (only required to run the Test Suite, needs Ruby). Add  to `.bash_profile` (or `.profile`):
+* FRUIT is only required to run the Test Suit. It needs a Ruby installation to work. First, add to `.bash_profile` or `.profile`:
   ```
   GEM_HOME=$HOME/.gem
   PATH=$PATH:$GEM_HOME/bin
@@ -55,6 +55,8 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
        ./atchem2
        ```
 
+If the model run completes without errors, AtChem2 has been successfully installed.
+
 ### Note for macOS users
 
 When AtChem2 is run for the first time, it may give an error like this:
@@ -72,6 +74,6 @@ In this case, type at the terminal prompt the following command (change the path
 export DYLD_LIBRARY_PATH=$(HOME)/atchem-lib/cvode/lib
 ```
 
-To make it permanent, add the command to `.bash_profile` (or `.profile`).
+To make it permanent, add the command to `.bash_profile` or `.profile`.
 
 Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) and hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
