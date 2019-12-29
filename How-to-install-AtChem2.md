@@ -22,9 +22,9 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ```
   ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
-  Add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` or `.profile`.
+  Then, add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` or `.profile`.
 
-* FRUIT is only required to run the Test Suit. It needs a Ruby installation to work. First, add to `.bash_profile` or `.profile`:
+* FRUIT is only required to run the Test Suite. It needs a Ruby installation to work. First, add to `.bash_profile` or `.profile`:
   ```
   GEM_HOME=$HOME/.gem
   PATH=$PATH:$GEM_HOME/bin
@@ -37,18 +37,23 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 ## Installation
 
 1. After installing the dependencies, copy the example `Makefile` to the AtChem2 _main directory_:
+
    ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
+
    OR
+
    ```cp ./tools/Makefile ./Makefile``` (v1.1.1 and earlier)
 
 2. Edit `./Makefile` to set the correct paths of CVODE, openlibm and (optionally) FRUIT.
 
 3. To test the installation, [[compile|How-to-compile-AtChem2]] and [[run|How-to-run-AtChem2]] the example mechanism:
+
    * for v1.2:
        ```
        ./build/build_atchem2.sh ./mcm/mechanism_test.fac
        ./atchem2
        ```
+
    * for v1.1.1 and earlier:
        ```
        ./tools/build.sh ./tools/mcm_example.fac
@@ -74,6 +79,6 @@ In this case, type at the terminal prompt the following command (change the path
 export DYLD_LIBRARY_PATH=$(HOME)/atchem-lib/cvode/lib
 ```
 
-To make it permanent, add the command to `.bash_profile` or `.profile`.
+To make the change permanent, add the command to `.bash_profile` or `.profile`.
 
 Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) and hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
