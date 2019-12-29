@@ -4,7 +4,7 @@ AtChem2 can be installed on Unix/Linux or macOS systems. Download the latest sta
 
 ## Requirements
 
-* Fortran compiler: GNU `gfortran` or Intel `ifort`.
+* Fortran compiler: GNU `gfortran` (default) or Intel `ifort`.
 * Python, cmake, Ruby (optional).
 * BLAS, LAPACK.
 
@@ -18,13 +18,18 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ./tools/install/install_openlibm.sh ~/atchem-lib/
   ```
 
-* numdiff (only required to run the test suite) may already be installed on the system. If not, it can be installed locally in the _dependencies directory_:
+* numdiff (only required to run the Test Suite) may already be installed. If not, it can be installed locally in the _dependencies directory_:
   ```
   ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
-  Add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to the `.bash_profile` (or `.profile`) file.
+  Add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` (or `.profile`).
 
-* FRUIT (only required to run the test suite, needs Ruby):
+* FRUIT (only required to run the Test Suite, needs Ruby). Add  to `.bash_profile` (or `.profile`):
+  ```
+  GEM_HOME=$HOME/.gem
+  PATH=$PATH:$GEM_HOME/bin
+  ```
+  Then, run the installation script:
   ```
   ./tools/install/install_fruit.sh ~/atchem-lib/
   ```
@@ -32,23 +37,18 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 ## Installation
 
 1. After installing the dependencies, copy the example `Makefile` to the AtChem2 _main directory_:
-
    ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
-
    OR
-
    ```cp ./tools/Makefile ./Makefile``` (v1.1.1 and earlier)
 
-2. Edit `./Makefile` to set the correct paths to CVODE, openlibm and (optionally) FRUIT.
+2. Edit `./Makefile` to set the correct paths of CVODE, openlibm and (optionally) FRUIT.
 
 3. To test the installation, [[compile|How-to-compile-AtChem2]] and [[run|How-to-run-AtChem2]] the example mechanism:
-
    * for v1.2:
        ```
-       ./build/build.sh ./mcm/mechanism_test.fac
+       ./build/build_atchem2.sh ./mcm/mechanism_test.fac
        ./atchem2
        ```
-
    * for v1.1.1 and earlier:
        ```
        ./tools/build.sh ./tools/mcm_example.fac
@@ -72,6 +72,6 @@ In this case, type at the terminal prompt the following command (change the path
 export DYLD_LIBRARY_PATH=$(HOME)/atchem-lib/cvode/lib
 ```
 
-To make it permanent, add the command to the `~/.bash_profile` file.
+To make it permanent, add the command to `.bash_profile` (or `.profile`).
 
 Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) and hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
