@@ -1,17 +1,17 @@
-AtChem2 is compiled with the script `build.sh`, located in the `tools/` directory. Depending on the version of AtChem2, the `build.sh` script takes 3 or 4 positional arguments (i.e., the arguments must be provided in a precise order).
+AtChem2 is compiled using a build script, called `build/build_atchem2.sh` in version 1.2 and `tools/build.sh` in previous versions. Depending on the version of AtChem2, the build script takes 3 or 4 positional arguments (i.e., the arguments must be provided in a precise order).
 
 **_For more information, see the AtChem2 manual in the `doc/` directory._**
 
 ## version 1.2
 
-`build.sh` has 3 positional arguments:
+`build_atchem2.sh` has 3 positional arguments:
 
 1. path to the chemical mechanism file (`.fac`)
 2. path to the model configuration directory - default: `model/configuration/`
 3. path to the MCM data files directory - default: `mcm/`
 
 ```
-./tools/build.sh ./model/mechanism.fac ./model/configuration/ ./mcm/
+./build/build_atchem2.sh ./model/mechanism.fac ./model/configuration/ ./mcm/
 ```
 
 ## version 1.1.*
