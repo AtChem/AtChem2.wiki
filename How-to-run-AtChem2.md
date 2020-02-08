@@ -4,45 +4,43 @@ The `atchem2` executable takes a number of arguments, which indicate the locatio
 
 ## version 1.2
 
-`atchem2` has 10 named arguments:
+`atchem2` has 9 named arguments:
 
 1. `--model`: path to the model directory - default: `model/`
 2. `--output`: path to the output directory - default: `model/output/`
-3. `--reactionRates`: path to the output reaction rates directory - default: `model/output/reactionRates/`
-4. `--configuration`: path to the model configuration directory - default: `model/configuration/`
-5. `--constraints`: path to the constraints directory - default: `model/constraints/`
-6. `--env_constraints`: path to the environment constraints directory - default: `model/constraints/environment/`
-7. `--photo_constraints`: path to the photolysis constraints directory - default: `model/constraints/photolysis/`
-8. `--spec_constraints`: path to the chemical constraints directory - default: `model/constraints/species/`
-9. `--mcm`: path to the MCM data files directory - default: `mcm/`
-10. `--shared-lib`: path to the `mechanism.so` shared library - default: `model/configuration/`
+3. `--configuration`: path to the model configuration directory - default: `model/configuration/`
+4. `--constraints`: path to the constraints directory - default: `model/constraints/`
+5. `--env_constraints`: path to the environment constraints directory - default: `model/constraints/environment/`
+6. `--photo_constraints`: path to the photolysis constraints directory - default: `model/constraints/photolysis/`
+7. `--spec_constraints`: path to the chemical constraints directory - default: `model/constraints/species/`
+8. `--mcm`: path to the MCM data files directory - default: `mcm/`
+9. `--shared-lib`: path to the `mechanism.so` shared library - default: `model/configuration/mechanism.so`
 
 In addition, the `--help` flag displays a help message.
 
 The order of the flags does not matter. If a flag is not specified, AtChem2 assumes the default value for the corresponding argument, using the following hierarchical directory structure:
 
 ```
-                                             +-----------------------+-----------------------+
-                                             |                       |                       |
-                                           model/                   mcm/            model/configuration/
-                                             |                                         mechanism.so
-                                             | 
-        +------------------------------------+-------------------------------+
-        |                                    |                               |
-     output/                            constraints/                   configuration/
-        |                                    |
-  reactionRates/            +----------------+----------------+
-                            |                |                |
-                       environment/      photolysis/       species/
+                                          +---------------+-------------------------+
+                                          |               |                         |
+                                        model/           mcm/        model/configuration/mechanism.so
+                                          |
+                                          | 
+     +------------------------------------+-------------------------------+
+     |                                    |                               |
+  output/                            constraints/                   configuration/
+                                          |
+                         +----------------+----------------+
+                         |                |                |
+                    environment/      photolysis/       species/
 ```
 
 For example:
 
-- `./atchem2 --model=model/`
 - `./atchem2 --model=model/ --shared-lib=model/configuration/mechanism.so`
-- `./atchem2 --model=model/ --output=model/output/`
+- `./atchem2 --output=model/output/`
 - `./atchem2 --configuration=model/configuration/ --output=model/output/`
-- `./atchem2 --configuration=model/configuration/ --constraints=model/constraints/ --output=model/output/`
+- `./atchem2 --constraints=model/constraints/ --output=model/output/`
 
 ## version 1.1.*
 
