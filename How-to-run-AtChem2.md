@@ -14,7 +14,7 @@ The `atchem2` executable takes a number of arguments, which indicate the locatio
 6. `--photo_constraints`: path to the photolysis constraints directory - default: `model/constraints/photolysis/`
 7. `--spec_constraints`: path to the chemical constraints directory - default: `model/constraints/species/`
 8. `--mcm`: path to the MCM data files directory - default: `mcm/`
-9. `--shared-lib`: path to the `mechanism.so` shared library - default: `model/configuration/mechanism.so`
+9. `--shared_lib`: path to the `mechanism.so` shared library - default: `model/configuration/mechanism.so`
 
 In addition, the `--help` flag displays a help message.
 
@@ -37,7 +37,7 @@ The order of the flags does not matter. If a flag is not specified, AtChem2 assu
 
 For example:
 
-- `./atchem2 --model=model/ --shared-lib=model/configuration/mechanism.so`
+- `./atchem2 --model=model/ --shared_lib=model/configuration/mechanism.so`
 - `./atchem2 --output=model/output/`
 - `./atchem2 --configuration=model/configuration/ --output=model/output/`
 - `./atchem2 --constraints=model/constraints/ --output=model/output/`
