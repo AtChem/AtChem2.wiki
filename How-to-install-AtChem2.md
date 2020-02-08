@@ -22,12 +22,12 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ```
   ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
-  Then, add `PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` or `.profile`.
+  Then, add `export PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` or `.profile`.
 
-* FRUIT is only required to run the Test Suite. It needs a Ruby installation to work. First, add to `.bash_profile` or `.profile`:
+* FRUIT is only required to run the Test Suite. It needs a Ruby installation to work. First, add the following command to `.bash_profile` or `.profile`:
   ```
-  GEM_HOME=$HOME/.gem
-  PATH=$PATH:$GEM_HOME/bin
+  export GEM_HOME=$HOME/.gem
+  export PATH=$PATH:$GEM_HOME/bin
   ```
   Then, run the installation script:
   ```
@@ -76,7 +76,7 @@ Abort trap: 6
 In this case, type at the terminal prompt the following command (change the path to the CVODE library as appropriate):
 
 ```
-export DYLD_LIBRARY_PATH=$(HOME)/atchem-lib/cvode/lib
+export DYLD_LIBRARY_PATH=$HOME/atchem-lib/cvode/lib
 ```
 
 To make the change permanent, add the command to `.bash_profile` or `.profile`.
