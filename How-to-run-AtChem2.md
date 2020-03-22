@@ -21,24 +21,24 @@ In addition, the `--help` flag displays a help message.
 The order of the flags does not matter. If a flag is not specified, AtChem2 assumes the default value for the corresponding argument, using the following hierarchical directory structure:
 
 ```
-                                          +---------------+-------------------------+
-                                          |               |                         |
-                                        model/           mcm/        model/configuration/mechanism.so
-                                          |
-                                          | 
-     +------------------------------------+-------------------------------+
-     |                                    |                               |
-  output/                            constraints/                   configuration/
-                                          |
-                         +----------------+----------------+
-                         |                |                |
-                    environment/      photolysis/       species/
+                                     +---------------+-------------------------+
+                                     |               |                         |
+                                   model/           mcm/        model/configuration/mechanism.so
+                                     |
+                                     | 
+     +-------------------------------+-------------------------------+
+     |                               |                               |
+  output/                       constraints/                   configuration/
+                                     |
+                    +----------------+----------------+
+                    |                |                |
+               environment/      photolysis/       species/
 ```
 
 For example:
 
 - `./atchem2 --model=model/ --shared_lib=model/configuration/mechanism.so`
-- `./atchem2 --output=model/output/`
+- `./atchem2 --output=model/output/ --shared_lib=model/configuration/mechanism.so`
 - `./atchem2 --configuration=model/configuration/ --output=model/output/`
 - `./atchem2 --constraints=model/constraints/ --output=model/output/`
 
@@ -55,7 +55,7 @@ For example:
 7. path to the photolysis constraints directory - default = `model/constraints/photolysis/`
 
 ```
-./atchem2 ./model/output/ ./model/output/reactionRates/ ./model/configuration/ ./mcm/ ./model/constraints/species/ /model/constraints/environment/ ./model/constraints/photolysis/
+./atchem2 ./model/output/ ./model/output/reactionRates/ ./model/configuration/ ./mcm/ ./model/constraints/species/ ./model/constraints/environment/ ./model/constraints/photolysis/
 ```
 
 ## version 1.0 and earlier
