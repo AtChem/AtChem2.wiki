@@ -1,16 +1,17 @@
-AtChem2 can be installed on Unix/Linux or macOS systems. Download the latest stable release at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the zip file with the development version (`master branch`) or use **git** to clone the repository.
+AtChem2 can be installed on Unix/Linux and macOS systems. Download the latest stable release at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the archive file of the development version (`master branch`) or use **git** to clone the repository.
 
 **_For more information, see the AtChem2 manual in the `doc/` directory._**
 
 ## Requirements
 
 * Fortran compiler: GNU `gfortran` (default) or Intel `ifort`.
-* Python, cmake, Ruby (optional).
+* Python, cmake.
+* Ruby (optional, required by FRUIT).
 * BLAS, LAPACK.
 
 ## Dependencies
 
-The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atchem-lib/`) using the scripts in the `tools/install/` directory.
+The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atchem-lib/`) using the scripts in the `tools/install/` directory.
 
 * CVODE and openlibm:
   ```
@@ -18,13 +19,13 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
   ./tools/install/install_openlibm.sh ~/atchem-lib/
   ```
 
-* numdiff is only required to run the Test Suite. It may already be present on the system, otherwise it can be installed locally in the _dependencies directory_:
+* numdiff is only required to run the Test Suite. It may already be present on the system, otherwise it can be installed locally in the _Dependencies Directory_:
   ```
   ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
   Then, add `export PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `.bash_profile` or `.profile`.
 
-* FRUIT is only required to run the Test Suite. It needs a Ruby installation to work. First, add the following command to `.bash_profile` or `.profile`:
+* FRUIT is only required to run the Test Suite. First, add the following command to `.bash_profile` or `.profile`:
   ```
   export GEM_HOME=$HOME/.gem
   export PATH=$PATH:$GEM_HOME/bin
@@ -36,7 +37,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
 ## Installation
 
-1. After installing the dependencies, copy the example `Makefile` to the AtChem2 _main directory_:
+1. After installing the dependencies, copy the example `Makefile` to the AtChem2 _Main Directory_:
 
    ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
 
@@ -44,7 +45,7 @@ The dependencies are installed in a _dependencies directory_ (e.g., `$HOME/atche
 
    ```cp ./tools/Makefile ./Makefile``` (v1.1.1 and earlier)
 
-2. Edit `./Makefile` to set the correct paths of CVODE, openlibm and (optionally) FRUIT.
+2. Edit the `./Makefile` to set the correct paths of CVODE, openlibm and (optionally) FRUIT.
 
 3. To test the installation, [[compile|How-to-compile-AtChem2]] and [[run|How-to-run-AtChem2]] the example mechanism:
 
