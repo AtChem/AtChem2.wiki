@@ -7,17 +7,34 @@ Some examples of job submission scripts are shown below.
 ## Portable Batch System (PBS)
 
 ```
+#!/bin/bash
 #PBS -o atchem2.log
 #PBS -e atchem2_error.log
 #PBS -N base_model_v1
+#PBS -m bea
 #PBS -l walltime=15:00:00
 #PBS -l vmem=10gb
-#PBS -m bea
 #PBS -l nodes=1:ppn=1
 
 cd ~/AtChem2/
-
 MODELDIR="base_model_v1"
+./atchem2 --model=$MODELDIR --shared_lib=$MODELDIR/configuration/mechanism.so
+```
 
-./atchem2 --model=$MODELDIR --shared-lib=$MODELDIR/configuration/mechanism.so
+## Slurm 
+
+```
+#!/bin/bash
+#SBATCH -o atchem2.log
+#SBATCH -e atchem2_error.log
+#SBATCH --job-name=model
+#SBATCH --mail-type=ALL
+#SBATCH --time=00:03:00
+#SBATCH --mem=10gb
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+
+cd ~/AtChem2/
+MODELDIR="model"
+./atchem2 --model=$MODELDIR --shared_lib=$MODELDIR/configuration/mechanism.so
 ```
