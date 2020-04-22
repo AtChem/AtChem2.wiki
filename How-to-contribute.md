@@ -1,12 +1,10 @@
-Feedback, bug reports, comments and suggestions are welcome. Please check [this page](https://github.com/AtChem/AtChem2/issues) for a list of known and current issues, and [this page](https://github.com/AtChem/AtChem2/projects/1) for the development roadmap of Atchem2.
+The best way to contribute to the development of AtChem2 is to use **git**. Coding guidelines can be found in the AtChem2 manual (in the `doc/` directory) and Python scripts to check the formatting and the style of the code are available in the `tools/` directory.
 
-If you want to contribute to the development of AtChem2, the best way is to use **git**. Coding guidelines are included in the AtChem2 manual (see the `doc/` directory) and scripts to check the formatting and the style of the code are available in the `tools/` directory.
+The procedure to submit contributions is as follows:
 
-The procedure to contribute code is described below:
+1. Fork the main repository (`AtChem/AtChem2`) to a local repository (`username/AtChem2`).
 
-1. Fork the official repository (`AtChem/AtChem2`) to your github account (`username/AtChem2`).
-
-2. Configure git so that `origin` is your fork (`username/AtChem2`) and `upstream` is the official repository (`AtChem/AtChem2`). The output of `git remote -v` should look like this:
+2. Configure git so that `origin` is the forked repository (`username/AtChem2`), and `upstream` is the main repository (`AtChem/AtChem2`). The output of `git remote -v` should look like this:
     ```
     origin	git@github.com:username/AtChem2.git (fetch)
     origin	git@github.com:username/AtChem2.git (push)
@@ -14,8 +12,8 @@ The procedure to contribute code is described below:
     upstream	git@github.com:AtChem/AtChem2.git (push)
     ```
 
-3. Create a new branch in your local repository. Make your edits on the branch, commit and push. Before committing, it is advised to run the test suite locally to verify whether the changes could cause any problem. Note that the test suite also checks the style and indentation of the code.
+3. Create a new branch in the forked repository. Make the necessary edits on the branch, commit and push. Before committing, it is recommended to run the Test Suite locally by executing the command `make alltests` (or `make tests`, if FRUIT is not [[installed|How to install AtChem2]]); this verifies that the proposed changes will not cause problems and also checks the style and indentation of the code.
 
-4. Submit a pull request, together with a brief description of the proposed changes. One of the admins will review the edits and approve them or ask for additional changes, as appropriate.
+4. Submit a pull request, together with a brief description of the proposed changes. One of the admins will review the pull request and approve it or ask for additional modifications, as appropriate.
 
-Contributions can also be submitted via email or via the [issues page](https://github.com/AtChem/AtChem2/issues).
+Contributions can also be submitted via email or via the [Issues page](https://github.com/AtChem/AtChem2/issues).
