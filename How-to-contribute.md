@@ -1,10 +1,10 @@
-The best way to contribute to the development of AtChem2 is to use **git**. Coding guidelines can be found in the AtChem2 manual (in the `doc/` directory) and Python scripts to check the formatting and the style of the code are available in the `tools/` directory.
+The best way to contribute to the development of AtChem2 is to use **git**. Coding guidelines can be found in the AtChem2 manual (in the `doc/` directory) and Python scripts to check the formatting and the style of the code are available in the `tools/` directory. A working [knowledge](https://swcarpentry.github.io/git-novice/) of git is required. 
 
-The procedure to submit contributions is as follows:
+The procedure to submit contributions with git is as follows:
 
 1. Fork the main repository (`AtChem/AtChem2`) to a local repository (`username/AtChem2`).
 
-2. Configure git so that `origin` is the forked repository (`username/AtChem2`), and `upstream` is the main repository (`AtChem/AtChem2`). The output of `git remote -v` should look like this:
+2. Configure git so that `origin` is the forked repository (`username/AtChem2`) and `upstream` is the main repository (`AtChem/AtChem2`). The output of `git remote -v` should look like this:
     ```
     origin	git@github.com:username/AtChem2.git (fetch)
     origin	git@github.com:username/AtChem2.git (push)
