@@ -1,4 +1,4 @@
-The best way to contribute to the development of AtChem2 is to use **git**. Coding guidelines can be found in the AtChem2 manual (in the `doc/` directory) and Python scripts to check the formatting and the style of the code are available in the `tools/` directory. A working [knowledge](https://swcarpentry.github.io/git-novice/) of git is required. 
+The best way to contribute to the development of AtChem2 is to use **git**. Coding guidelines can be found in the **_AtChem2 manual_** (in the `doc/` directory) and Python scripts to check the formatting and the style of the code are available in the `tools/` directory. A working [knowledge of git](https://swcarpentry.github.io/git-novice/) is required. 
 
 The procedure to submit contributions with git is as follows:
 
