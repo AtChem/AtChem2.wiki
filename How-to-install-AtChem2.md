@@ -5,7 +5,7 @@ AtChem2 can be installed on Unix/Linux and macOS systems. Download the latest st
 ## Requirements
 
 * Fortran compiler: GNU `gfortran` (default) or Intel `ifort`.
-* Python, cmake.
+* Python, make, cmake.
 * Ruby (optional, required by FRUIT).
 * BLAS, LAPACK.
 
