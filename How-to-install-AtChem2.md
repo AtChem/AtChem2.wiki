@@ -44,7 +44,7 @@ The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atche
 
    ```cp ./tools/Makefile ./Makefile``` (v1.1.1 and earlier)
 
-2. Edit the `./Makefile` to set the correct paths of CVODE, openlibm and (optionally) FRUIT.
+2. Edit the `./Makefile` to set the correct paths of CVODE, openlibm and (if installed) FRUIT.
 
 3. To test the installation, [[compile|How-to-compile-AtChem2]] and [[run|How-to-run-AtChem2]] the example mechanism:
 
@@ -62,4 +62,4 @@ The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atche
 
 If the model run completes without errors, AtChem2 has been successfully installed.
 
-**Note for macOS users**: if the first model run crashes with an error about the `dyld` library, check [[these instructions|Known-Issues#execution-error-on-macos]].
+**Note for macOS users**: if the first model run crashes with an error related to `rpath`, check [[these instructions|Known-Issues#execution-error-on-macos]].
