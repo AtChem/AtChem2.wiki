@@ -7,7 +7,6 @@ AtChem2 can be installed on Unix/Linux and macOS systems. Download the latest st
 * Fortran compiler: GNU `gfortran` (default) or Intel `ifort`.
 * Python, make, cmake.
 * Ruby (optional, required by FRUIT).
-* BLAS, LAPACK.
 
 ## Dependencies
 
@@ -63,23 +62,4 @@ The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atche
 
 If the model run completes without errors, AtChem2 has been successfully installed.
 
-### Note for macOS users
-
-When AtChem2 is run for the first time, it may give an error like this:
-
-```
-dyld: Library not loaded: @rpath/libsundials_cvode.2.dylib
-Referenced from: /Users/username/AtChem2/./atchem2
-Reason: image not found
-Abort trap: 6
-```
-
-In this case, type at the terminal prompt the following command (change the path to the CVODE library as appropriate):
-
-```
-export DYLD_LIBRARY_PATH=$HOME/atchem-lib/cvode/lib
-```
-
-To make the change permanent, add the command to `.bash_profile` or `.profile`.
-
-Advanced users may wish to use instead the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) and hardcode `rpath` in this instance for each of `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`.
+**Note for macOS users**: if the first model run crashes with an error about the `dyld` library, check [[these instructions|Known-Issues#execution-error-on-macos]].
