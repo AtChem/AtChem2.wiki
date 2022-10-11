@@ -12,7 +12,7 @@ The procedure to submit contributions with git is as follows:
     upstream	git@github.com:AtChem/AtChem2.git (push)
     ```
 
-3. Create a new branch in the forked repository. Make the necessary edits on the branch, commit and push. Before committing, it is recommended to run the Test Suite locally by executing the command `make alltests` (or `make tests`, if FRUIT is not [[installed|How to install AtChem2]]); this verifies that the proposed changes will not cause problems and also checks the style and indentation of the code.
+3. Create a new branch in the forked repository. Edit the code on the new branch, then commit and push. Before committing, it is recommended to run the Test Suite locally by executing the command `make alltests` (or `make oldtests`, if FRUIT is not [[installed|How-to-install-AtChem2#dependencies]]). The Test Suite verifies that the proposed changes will not break the code and checks that the new code conforms to the style guidelines.
 
 4. Submit a pull request, together with a brief description of the proposed changes. One of the admins will review the pull request and approve it or ask for additional modifications, as appropriate.
 
