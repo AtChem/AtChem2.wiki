@@ -1,8 +1,8 @@
 AtChem2 can be used on High Performance Computing (HPC) systems. Consult the system administrator and the local documentation for information on how to [[install|How-to-install-AtChem2]] and [[compile|How-to-compile-AtChem2]] AtChem2 on an HPC system.
 
-Usually, HPC systems allocate computing resources via a job scheduler, which requires a **job submission script**. The format and the syntax of the submission script depend on the specific software and setup of the HPC system.
+Usually, HPC systems allocate computing resources via a job scheduler, which requires a **job submission script**. The format and the syntax of the job submission script depend on the specific software and setup of the HPC system.
 
-Some examples of job submission scripts are shown below, for reference.
+Some examples of job submission scripts are shown below.
 
 ## Portable Batch System (PBS)
 
