@@ -1,4 +1,4 @@
-The `atchem2` executable takes a number of arguments, which indicate the location of the configuration files, of the model constraints and of the model output. In version 1.2, a system of flags is used to pass the arguments to the executable (named arguments). In previous versions of AtChem2, the arguments have to be provided to the executable in a precise order (positional arguments). 
+The `atchem2` executable takes a number of arguments, which indicate the location of the configuration files, of the model constraints and of the model output. In version 1.2, a system of flags is used to pass the arguments to the executable (named arguments). In previous versions, the arguments have to be provided to the executable in a precise order (positional arguments). 
 
 **_For more information, see the AtChem2 manual in the `doc/` directory._**
 
