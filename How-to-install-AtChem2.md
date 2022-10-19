@@ -12,19 +12,19 @@ AtChem2 can be installed on Unix/Linux and macOS systems. Download the latest st
 
 The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atchem-lib/`) using the scripts in the `tools/install/` directory. The install scripts must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`).
 
-* CVODE and openlibm:
+* **CVODE** and **openlibm**:
   ```
   ./tools/install/install_cvode.sh ~/atchem-lib/
   ./tools/install/install_openlibm.sh ~/atchem-lib/
   ```
 
-* numdiff is only required to run the Test Suite. It may already be present on the system, otherwise it can be installed locally in the _Dependencies Directory_:
+* **numdiff** is only required to run the Test Suite. It may already be present on the system, otherwise it can be installed locally in the _Dependencies Directory_:
   ```
   ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
   ```
   Then, add `export PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `~/.bash_profile` (or `~/.profile`).
 
-* FRUIT is only required to run the Test Suite. First, add to `~/.bash_profile` (or `~/.profile`):
+* **FRUIT** is only required to run the Test Suite. First, add to `~/.bash_profile` (or `~/.profile`):
   ```
   export GEM_HOME=$HOME/.gem
   export PATH=$PATH:$GEM_HOME/bin
@@ -66,6 +66,4 @@ The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atche
        ./atchem2
        ```
 
-If the model run completes without errors, AtChem2 has been successfully installed.
-
-**Note for macOS users**: if the first model run crashes with an error related to `rpath`, follow [[these instructions|Known-Issues#execution-error-on-macos]].
+If the model compiles and runs without errors, AtChem2 has been successfully installed. In case of errors, please check the page of [[known issues|Known-Issues]].
