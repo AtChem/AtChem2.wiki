@@ -1,37 +1,39 @@
-AtChem2 can be installed on Unix/Linux and macOS systems. Download the latest stable release at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the archive file of the development version (`master branch`) or use **git** to clone the repository.
+**AtChem2** can be installed on Unix/Linux and macOS systems. Download the latest stable version at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the archive file of the development version (`master branch`) or use **git** to clone the repository.
 
 **_For more information, see the AtChem2 manual in the `doc/` directory._**
 
 ## Requirements
 
-* Fortran compiler: GNU `gfortran` (default) or Intel `ifort`.
-* Python, `cmake`.
-* Ruby (optional, required by FRUIT).
+* bash or bash-compatible shell
+* text editor
+* Fortran compiler: GNU `gfortran` (default) or Intel `ifort`
+* Python
+* Ruby (optional, required by FRUIT)
 
 ## Dependencies
 
-The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/atchem-lib/`) using the scripts in the `tools/install/` directory. The install scripts must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`).
+The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/AtChem-lib/`) using the scripts in the `tools/install/` directory. The install scripts must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`). Compilation of the dependencies requires `gcc` and `cmake`.
 
 * **CVODE** and **openlibm**:
   ```
-  ./tools/install/install_cvode.sh ~/atchem-lib/
-  ./tools/install/install_openlibm.sh ~/atchem-lib/
+  ./tools/install/install_cvode.sh ~/AtChem-lib/
+  ./tools/install/install_openlibm.sh ~/AtChem-lib/
   ```
 
-* **numdiff** is only required to run the Test Suite. It may already be present on the system, otherwise it can be installed locally in the _Dependencies Directory_:
+* **numdiff** is only required to run the Testsuite. It may already be present on the system, otherwise it can be installed locally in the _Dependencies Directory_:
   ```
-  ./tools/install/install_numdiff.sh ~/atchem-lib/numdiff/
+  ./tools/install/install_numdiff.sh ~/AtChem-lib/numdiff/
   ```
-  Then, add `export PATH=$PATH:$HOME/atchem-lib/numdiff/bin` to `~/.bash_profile` (or `~/.profile`).
+  Then, add `export PATH=$PATH:$HOME/AtChem-lib/numdiff/bin` to `~/.bash_profile` (or `~/.profile`) and restart the terminal.
 
-* **FRUIT** is only required to run the Test Suite. First, add to `~/.bash_profile` (or `~/.profile`):
+* **FRUIT** is only required to run the unit tests of the Testsuite. First, add to `~/.bash_profile` (or `~/.profile`):
   ```
   export GEM_HOME=$HOME/.gem
   export PATH=$PATH:$GEM_HOME/bin
   ```
-  Then, run the installation script:
+  Then, restart the terminal and run the installation script:
   ```
-  ./tools/install/install_fruit.sh ~/atchem-lib/
+  ./tools/install/install_fruit.sh ~/AtChem-lib/
   ```
 
 ## Installation
