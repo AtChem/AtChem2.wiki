@@ -1,4 +1,4 @@
-**AtChem2** is compiled using a build script, called `build/build_atchem2.sh` from version 1.2 and `tools/build.sh` in previous versions. Depending on the version of AtChem2, the build script takes 3 or 4 positional arguments (i.e., the arguments must be provided in a precise order). The build script must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`).
+**AtChem2** is compiled using a build script, called `build/build_atchem2.sh` from version 1.2 and `tools/build.sh` in previous versions. Depending on the version of AtChem2, the build script takes 3 or 4 positional arguments (i.e., the arguments must be provided in a precise order). The build script must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`), where it creates the `atchem2` executable.
 
 **_For more information, see the AtChem2 manual in the `doc/` directory._**
 
