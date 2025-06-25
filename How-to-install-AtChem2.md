@@ -1,10 +1,10 @@
-**AtChem2** can be installed on Unix/Linux and macOS systems. Download the latest stable version at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the archive file of the development version (`master branch`) or use **git** to clone the repository.
+**AtChem2** can be installed on Linux/Unix and macOS systems. Download the latest stable version at: https://github.com/AtChem/AtChem2/releases. Alternatively, download the archive file of the development version (`master branch`) or use **git** to clone the repository.
 
 **_For more information, see the AtChem2 manual in the `doc/` directory._**
 
 ## Requirements
 
-* bash or bash-compatible shell
+* bash (or bash-compatible) shell, with basic unix utilities: wget, tar/zip, make, etc...
 * text editor
 * Fortran compiler: GNU `gfortran` (default) or Intel `ifort`
 * Python
@@ -12,7 +12,7 @@
 
 ## Dependencies
 
-The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/AtChem-lib/`) using the scripts in the `tools/install/` directory. The install scripts must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`). Compilation of the dependencies requires `gcc` and `cmake`.
+The dependencies are installed in the _Dependencies Directory_ (e.g., `$HOME/AtChem-lib/`) using the scripts in the `tools/install/` directory. The install scripts must be run from the _Main Directory_ (e.g., `$HOME/AtChem2/`). Compilation of the dependencies requires `gcc` and `cmake`.
 
 * **CVODE** and **openlibm**:
   ```
@@ -40,7 +40,7 @@ The dependencies are installed in a _Dependencies Directory_ (e.g., `$HOME/AtChe
 
 1. After installing the dependencies, copy the example `Makefile` to the _Main Directory_:
 
-   ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2)
+   ```cp ./tools/install/Makefile.skel ./Makefile``` (v1.2 and later)
 
    OR
 
