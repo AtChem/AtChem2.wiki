@@ -47,13 +47,15 @@ To resolve this issue, set `DYLD_LIBRARY_PATH` to the directory containing the r
 export DYLD_LIBRARY_PATH="$HOME/AtChem-lib/cvode/lib"
 ```
 
-The change only applies to the current terminal session. To make it persistent, add the command to `.bash_profile` or `.profile` (depending on the shell configuration). Advanced users may prefer to configure the runtime search path (`rpath`) to locate the required libraries. In the case of CVODE, the libraries are: `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`. See the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) for more details.
+The change only applies to the current terminal session. To make it persistent, add the command to `.bash_profile` or `.profile` (depending on the shell configuration).
+
+Advanced users may prefer to configure the runtime search path (`rpath`) to locate the required libraries. In the case of CVODE, the libraries are: `libsundials_cvode.2.dylib`, `libsundials_fvecserial.2.dylib`, `libsundials_vecserial.2.dylib`. See the accepted answer in [this Stack Overflow post](https://stackoverflow.com/questions/17703510/dyld-library-not-loaded-reason-image-not-loaded) for more details.
 
 ---
 
 ## Build error with MCM v3.3.1 mechanisms
 
-Some chemical mechanisms (`*.fac`) extracted from the MCM v3.3.1 website may fail during conversion to the Fortran-compatible format. This causes the build process to fail with an error message similar to the following:
+Some chemical mechanisms downloaded from the older (pre-2023) MCM v3.3.1 website may fail to convert from FACSIMILE to a Fortran-compatible format. This causes the build process to fail with an error message similar to the following:
 
 ```
 Reading input file
@@ -81,4 +83,6 @@ KTR = KNO + KHO2 + KRO2 + KNO3 ;
 K16ISOM = (KTR*5.18D-04*EXP(1308/TEMP)) + (2.76D07*EXP(-6759/TEMP)) ;
 ```
 
-The `K16ISOM` rate coefficient is part of **CRI**, the reduced version of the MCM (http://cri.york.ac.uk/), and has been included in the MCM database by mistake. This error should be fixed with the publication of the new MCM website in 2023: download the mechanism again and restart the build process to solve the issue. Should the error still be present, the recommended workaround is to delete or comment (using `*`) the above lines from the `.fac` file and rerun the `build_atchem2.sh` script.
+The `K16ISOM` rate coefficient is part of **CRI**, the reduced version of the MCM (http://cri.york.ac.uk/), and was inadvertently included in the MCM database. <u>The issue was resolved with the launch of the new MCM website in 2023</u>. Therefore, the simplest solution is to download the chemical mechanism again, run `make clean` from the _Main Directory_, and rebuild the model.
+
+However, the error may still occur in some legacy `.fac` files. In this case, the recommended workaround is to delete or comment out the lines shown above (using the comment marker  `*`) in the `.fac` file, then rerun the `build_atchem2.sh` script.
